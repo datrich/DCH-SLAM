@@ -1,5 +1,14 @@
 <div align="center">
   <h1>DCH-SLAM: A CUDA-Accelerated Dynamic-Aware Visual SLAM<br>for Real-Time Deployment on Edge GPUs</h1>
+  <strong>Accepted at ICTA 2026</strong>
+  <p>
+    Dat Bui Minh Tuan<sup>1</sup>,
+    Cuong Phan Trong<sup>1</sup>,
+    Hung Nguyen Manh<sup>1</sup>,
+    Mai Cao Van<sup>1</sup>
+    <br>
+    <sup>1</sup>FPT University, Vietnam
+  </p>
 
   [<img src="https://img.shields.io/badge/GitHub-DCH--SLAM-black?logo=github" alt="GitHub">](https://github.com/datrich/DCH-SLAM)
   [<img src="https://img.shields.io/badge/Platform-Jetson_Orin_NX-green?logo=nvidia" alt="Jetson">](#)
@@ -186,12 +195,12 @@ DCH-SLAM is the first system to simultaneously address GPU-accelerated feature e
 If you find DCH-SLAM useful in your research, please cite:
 
 ```bibtex
-@inproceedings{anon2026dchslam,
+@inproceedings{bui2026dchslam,
   title={{DCH-SLAM}: A CUDA-Accelerated Dynamic-Aware Visual SLAM for Real-Time Deployment on Edge GPUs},
-  author={Anonymous},
-  booktitle={Proceedings of the International Conference on Intelligent Technologies and Applications (ICTA)},
+  author={Bui Minh Tuan, Dat and Phan Trong, Cuong and Nguyen Manh, Hung and Cao Van, Mai},
+  booktitle={Proceedings of the International Conference on Advances in Information and Communication Technology (ICTA)},
   year={2026},
-  note={Citation will be updated upon publication}
+  note={Accepted, to appear}
 }
 ```
 
